@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        /* ----------- GLOBAL STYLES ----------- */
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f6f6f6;
+            color: #333;
+        }
+
+        header {
+            background: #2E86C1;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav {
+            background: #1B4F72;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #AED6F1;
+        }
+
+        .section {
+            padding: 60px 10%;
+        }
+
+        h2 {
+            color: #1B4F72;
+            margin-bottom: 15px;
+        }
+
+        /* ----------- HOME SECTION ----------- */
+        #home {
+            text-align: center;
+            padding: 80px 10%;
+            background: #D6EAF8;
+        }
+
+        #home h1 {
+            font-size: 40px;
+            color: #154360;
+        }
+
+        #home p {
+            font-size: 20px;
+        }
+
+        /* ----------- ABOUT SECTION ----------- */
+        #about {
+            background: white;
+            border-radius: 10px;
+        }
+
+        /* ----------- EDUCATION & SKILLS ----------- */
+        .edu-box, .skill-box {
+            background: #EBF5FB;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 6px solid #2f9be3;
+            border-radius: 6px;
+        }
+
+        /* ----------- PROJECTS ----------- */
+        .project-card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+            border-left: 6px solid #2E86C1;
+        }
+
+        /* ----------- CONTACT ----------- */
+        #contact a {
+            color: #a8d03b;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            background: #1B4F72;
+            color: white;
+            padding: 12px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>My Personal Portfolio</header>
+
+    <!-- NAVIGATION MENU -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#education">Education / Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home">
+        <img src="photo.jpeg" alt="">
+        <h1>Hi, I'm ANKIT</h1>
+        <p>Welcome to my personal portfolio website!</p>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            I am ANKIT, a passionate student with an interest in web development, programming, and technology.
+            I enjoy creating clean, functional, and user-friendly web applications.
+        </p>
+    </section>
+
+    <!-- EDUCATION & SKILLS SECTION -->
+    <section id="education" class="section">
+        <h2>Education</h2>
+
+        <div class="edu-box">
+            <h3>B.Tech in Computer SCience and Engineering</h3>
+            <p>DELHI TECHNOLOGICAL UNIVERSITY 2025–2029</p>
+        </div>
+
+        <h2>Skills</h2>
+
+        <div class="skill-box">
+            <ul>
+                <li>HTML, CSS</li>
+                <li>C Programming</li>
+                <li>Basic Java</li>
+                <li>Web Design</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+        <h2>Projects / Portfolio</h2>
+
+        <div class="project-card">
+            <h3>Project 1 – Portfolio Website</h3>
+            <p>A personal portfolio website built using HTML and CSS.</p>
+        </div>
+
+       
+
+        <div class="project-card">
+            <h3>Project 2 – Simple Calculator</h3>
+            <p>A calculator built in python  with basic arithmetic operations.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+        <h2>Contact Information</h2>
+        <p>Email: <a href="mailto:yourmail@gmail.com">ankit29dtu@gmail.com</a></p>
+        <p>LinkedIn: <a href="#">Your LinkedIn Profile</a></p>
+        <p>GitHub: <a href="#">Coming soon</a></p>
+    </section>
+
+    <footer>
+        © 2025 ANKIT — All Rights Reserved
+    </footer>
+
+</body>
+</html>
